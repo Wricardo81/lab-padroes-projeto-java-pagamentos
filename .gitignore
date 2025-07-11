@@ -1,0 +1,28 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build artifacts
+out/
+build/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Dependency directories
+/lib/
+/target/ # For Maven/Gradle projects, but good to include if you switch
+
+# OS generated files
+.DS_Store
+Thumbs.db
