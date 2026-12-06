@@ -21,8 +21,16 @@ build/
 
 # Dependency directories
 /lib/
-/target/ # For Maven/Gradle projects, but good to include if you switch
+/target/
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+
+# Additional build outputs
+target/
+out/
+build/
+*.class
+*.iml

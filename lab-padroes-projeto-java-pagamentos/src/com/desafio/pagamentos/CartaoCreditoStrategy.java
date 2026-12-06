@@ -16,7 +16,7 @@ public class CartaoCreditoStrategy implements PagamentoStrategy {
     @Override
     public void processarPagamento(double valor) {
         System.out.println("Processando pagamento de R$" + valor + " com Cartão de Crédito.");
-        System.out.println("Número do Cartão: " + numeroCartao.replaceAll("(\\d{4})(?!$)", "$1 ")); // Formatação simples
+        System.out.println("Número do Cartão: " + (numeroCartao != null && numeroCartao.length() >= 4 ? "**** " + numeroCartao.substring(numeroCartao.length() - 4) : "****")); // Formatação simples
         System.out.println("Titular: " + nomeTitular);
         System.out.println("Pagamento com Cartão de Crédito realizado com sucesso!");
     }
